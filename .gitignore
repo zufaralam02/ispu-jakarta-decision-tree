@@ -1,0 +1,7 @@
+.DS_Store
+**/.DS_Store
+__pycache__/
+.ipynb_checkpoints/
+*.tmp.*
+instruksi/krs*.jpeg
+ispu_dki_jakarta_2021_2024.csv
