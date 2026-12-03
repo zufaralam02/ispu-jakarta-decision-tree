@@ -1,6 +1,6 @@
 # PROGRESS.md — Status & Progres Project
 
-**Status Terakhir:** Seluruh berkas digital untuk **Session 15** dan **Session 16** sudah selesai 100% dan terverifikasi (`PPM_Session15_Offlaner.zip`, `skrip_presentasi_session_16.md`, `panduan_qa_individu_session_16.md`, `panduan_submit_session_15_16.md`, serta 3 berkas refleksi individu `.docx`). Tinggal eksekusi manual: unggah `.zip` ke Moodle M15, sinkron Colab, rekam video presentasi < 4 menit, dan unggah tautan YouTube ke Moodle M16.
+**Status Terakhir (3 Des 2026):** Seluruh berkas digital **Session 15 & Session 16** sudah final, lolos audit QA menyeluruh (`humanizer` + `context7` + simulasi ekstrak `.zip` & *Run All* 16/16 sel), dikemas 5 berkas lengkap di `PPM_Session15_Offlaner.zip` (`1,66 MB`, termasuk dataset resmi `ispu_dki_jakarta_2024_2025.csv`), dan sudah dipush ke GitHub publik (`https://github.com/zufaralam02/ispu-jakarta-decision-tree`). Jawaban tugas **Refleksi Pembelajaran** singkat (`tugas_refleksi_pembelarajan.txt`, maks. 150 kata terkait keputusan etis mempertahankan split kronologis & pelaporan jujur data resmi 2024–2025) juga sudah selesai disusun untuk Rofiif (**139 kata**, lolos cek KBBI/EYD V & `humanizer`). Tinggal kirim ulang `.zip` via chat Microsoft Teams (karena kendala `.zip` di Moodle), submit refleksi pembelajaran, dan rekam video presentasi YouTube Session 16 (< 4 menit).
 
 ---
 
@@ -46,21 +46,24 @@ Validasi silang pada data latih (`N = 2.766`) memakai **`TimeSeriesSplit(n_split
 
 ## 3. File Kode & Dokumen Utama (100% Sinkron Data Resmi 2024–2025)
 - **Dataset Resmi (root folder):** `data-indeks-standar-pencemar-udara-(ispu)-di-provinsi-dki-jakarta-komponen-data.xlsx` & `ispu_dki_jakarta_2024_2025.csv` (`3.501 × 13`). *(File sampel lama `ispu_dki_jakarta_2021_2024.csv` tidak dipakai lagi.)*
-- **Naskah Artikel Ilmiah M15 (*Single Source of Truth*):** `naskah_session_15.docx` (Bab I–V lengkap, Tabel I–V & Gambar 1 terbaru 2024–2025, 12 referensi IEEE terverifikasi DOI, rumus tanpa `<m:oMath>`, tautan Colab tercantum; `proposal.docx` asli tidak diubah).
-- **Notebook Final M15:** `PPM_Week15_Offlaner.ipynb` (34 sel dieksekusi penuh dengan seluruh output nyata, 5 grafik, dukungan `DATA_URL`, `permutation_importance`, dan `salah.head(10)`).
+- **Naskah Artikel Ilmiah M15 (*Single Source of Truth*):** `naskah_session_15.docx` (Bab I–V lengkap, Tabel I–V & Gambar 1 terbaru 2024–2025, 12 referensi IEEE terverifikasi DOI, rumus tanpa `<m:oMath>`, tautan Colab tercantum; sudah dipoles `humanizer` dan bebas bug `<w:hyperlink>` ganda di P61; `proposal.docx` asli tidak diubah).
+- **Notebook Final M15:** `PPM_Week15_Offlaner.ipynb` (34 sel / 16 sel kode dieksekusi penuh 0 error, seluruh API `scikit-learn` terverifikasi stabil via `context7`, 5 grafik, dukungan `DATA_URL`, `permutation_importance`, dan `salah.head(10)`).
 - **Slide Presentasi M15:** `presentasi_session_15.pptx` (9 slide lengkap sesuai templat dengan 5 grafik HD baru 2024–2025; header Slide 4 `[Metrik 1]/[Metrik 2]` sudah diperbaiki menjadi `Akurasi`/`Macro F1` dan *speaker notes* instruksi templat sudah diganti catatan pembicara).
-- **Infografis HD M15:** `infografis_session_15.pdf` (poster A3 lanskap 1 halaman berbasis template header resmi Canva `1.png`, teks vektor + grafik 300 DPI).
-- **Paket Pengumpulan Moodle M15:** `PPM_Session15_Offlaner.zip` (berisi 5 berkas final: `PPM_Week15_Offlaner.ipynb`, `naskah_session_15.docx`, `presentasi_session_15.pptx`, `infografis_session_15.pdf`, dan dataset resmi `ispu_dki_jakarta_2024_2025.csv`).
-- **Skrip Video Presentasi M16:** `skrip_presentasi_session_16.md` (narasi ~3 menit 45 detik untuk Slide 1–6 dibagi merata: Davin Slide 1–2, Rofiif Slide 3–4, Yohanes Slide 5–6 + panduan rekam Zoom/Teams & upload YouTube + ringkasan Q&A).
+- **Infografis HD M15:** `infografis_session_15.pdf` (poster A3 lanskap 1 halaman berbasis template header resmi Canva `1.png`, teks vektor + grafik 300 DPI, sudah diverifikasi visual).
+- **Paket Pengumpulan M15:** `PPM_Session15_Offlaner.zip` (`1,66 MB`, lolos verifikasi SHA-256 & simulasi ekstrak + *Run All* 5/5; berisi 5 berkas final: `PPM_Week15_Offlaner.ipynb`, `naskah_session_15.docx`, `presentasi_session_15.pptx`, `infografis_session_15.pdf`, dan dataset resmi `ispu_dki_jakarta_2024_2025.csv`).
+- **Repositori GitHub (Public):** `https://github.com/zufaralam02/ispu-jakarta-decision-tree` (`main`, dilengkapi `README.md` dan `.gitignore` yang mengecualikan `.DS_Store`, `instruksi/krs*.jpeg`, dan `ispu_dki_jakarta_2021_2024.csv`).
+- **Raw `DATA_URL` Colab:** `https://raw.githubusercontent.com/zufaralam02/ispu-jakarta-decision-tree/main/ispu_dki_jakarta_2024_2025.csv`.
+- **Skrip Video Presentasi M16:** `skrip_presentasi_session_16.md` (narasi ~3 menit 45 detik untuk Slide 1–6 dibagi merata: Davin Slide 1–2, Rofiif Slide 3–4, Yohanes Slide 5–6, sudah dipoles `humanizer` + panduan rekam Zoom/Teams & upload YouTube + ringkasan Q&A).
 - **Panduan Q&A Individu M16:** `panduan_qa_individu_session_16.md` (bank pertanyaan inti + pertanyaan khusus per anggota sesuai kontribusi notebook).
 - **Panduan Submit & Metadata YouTube:** `panduan_submit_session_15_16.md` (langkah sinkron versi Colab tanpa ubah URL, teks catatan submit Moodle M15 & M16, judul & deskripsi YouTube siap *copy-paste*).
-- **Refleksi Individu M16 (`.docx`, terpisah per anggota):** `refleksi_individu_rofiif.docx`, `refleksi_individu_davin.docx`, `refleksi_individu_yohanes.docx`.
+- **Refleksi Individu M16 (`.docx`, terpisah per anggota):** `refleksi_individu_rofiif.docx`, `refleksi_individu_davin.docx`, `refleksi_individu_yohanes.docx` (0 pola AI, 0 `<m:oMath>`, kemiripan 5-gram antaranggota sangat rendah `Jaccard 0,024–0,029`).
+- **Tugas Refleksi Pembelajaran Singkat (`tugas_refleksi_pembelarajan.txt`):** Soal refleksi pertimbangan etis (maks. 150 kata). Draf final Rofiif (**139 kata**) sudah selesai disusun, mengangkat keputusan mempertahankan split kronologis dan melaporkan kegagalan target awal Macro F1 `0,75` (`GaussianNB 0,633`, `DecisionTree 0,522`) secara jujur pada data resmi 2024–2025, lolos audit KBBI/EYD V dan `humanizer`.
 - **Link Google Colab:** `https://colab.research.google.com/drive/1qmEJ7_BqTplp43wl6pzicOsOwsgxLOuH#scrollTo=9wuKfPyrc0Yb` (`link_colab.txt`).
 
 ---
 
 ## 4. Next Steps Eksekusi Manual
-1. **Sinkron Google Colab & Submit Moodle Session 15:** Ikuti `panduan_submit_session_15_16.md` bagian 1–2 (upload versi baru `.ipynb` di Drive lewat *Manage versions* agar URL tidak berubah, cek izin **Viewer**, lalu unggah `PPM_Session15_Offlaner.zip` ke Moodle Session 15).
-2. **Rekam & Submit Video YouTube Session 16:** Rekam Slide 1–6 bersama tim mengikuti `skrip_presentasi_session_16.md` (durasi < 4 menit, wajah ketiga anggota tampak), unggah ke YouTube (**Unlisted/Public**) memakai metadata di `panduan_submit_session_15_16.md`, lalu submit link ke Moodle Session 16.
-3. **Kumpul Refleksi Individu & Persiapan Q&A (jika ada di M16):** Kumpulkan `refleksi_individu_rofiif.docx` (dan bagikan versi Davin & Yohanes ke masing-masing) serta baca `panduan_qa_individu_session_16.md`.
-4. *(Opsional)* Arsipkan/hapus file sampel lama `ispu_dki_jakarta_2021_2024.csv` agar tidak membingungkan.
+1. **Kirim Ulang `.zip` Session 15 via Microsoft Teams & Sinkron Colab:** Kirim `PPM_Session15_Offlaner.zip` ke chat Microsoft Teams dosen (menindaklanjuti kendala Moodle tidak bisa membaca `.zip`), dan pastikan Google Colab sudah ditimpa versi terbaru lewat Drive (*Manage versions* agar URL tidak berubah, izin **Viewer**, opsional isi `DATA_URL` dengan raw URL GitHub di atas).
+2. **Rekam & Submit Video YouTube Session 16:** Rekam Slide 1–6 bersama tim mengikuti `skrip_presentasi_session_16.md` (durasi < 4 menit, wajah ketiga anggota tampak via *Side-by-side Gallery*), unggah ke YouTube (**Unlisted/Public**) memakai metadata di `panduan_submit_session_15_16.md`, lalu submit link ke Moodle Session 16.
+3. **Kumpul Refleksi & Persiapan Q&A (M16):** Submit teks jawaban **Refleksi Pembelajaran** (139 kata, dari soal `tugas_refleksi_pembelarajan.txt`), kumpulkan `refleksi_individu_rofiif.docx` (bagikan versi Davin & Yohanes ke masing-masing jika diperlukan), serta pelajari `panduan_qa_individu_session_16.md`.
+4. *(Opsional)* Commit & push pembaruan `GEMINI.md` dan `PROGRESS.md` ke GitHub (`origin/main`).

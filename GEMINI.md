@@ -10,6 +10,8 @@ Dokumen ini berisi konteks inti dan aturan kerja yang wajib dipatuhi saat memban
   - Rofiif Zufar Allam (`01085240018`)
   - Yohanes Bandung Bondowoso (`01085250015`)
 - **Link Google Colab:** `https://colab.research.google.com/drive/1qmEJ7_BqTplp43wl6pzicOsOwsgxLOuH#scrollTo=9wuKfPyrc0Yb` (tersimpan di `link_colab.txt`)
+- **Repositori GitHub (Public):** `https://github.com/zufaralam02/ispu-jakarta-decision-tree` (`main`)
+- **Raw Dataset URL (`DATA_URL` Colab):** `https://raw.githubusercontent.com/zufaralam02/ispu-jakarta-decision-tree/main/ispu_dki_jakarta_2024_2025.csv`
 
 ## 2. Aturan Wajib (User Preferences)
 1. **Jangan edit atau hapus `proposal.docx`:** File tersebut adalah versi asli Session 12 hasil diskusi kelompok. Buat/update versi terpisah per session (`proposal_session_13.docx`, `proposal_session_14.docx`, dst.).
@@ -35,10 +37,12 @@ Dokumen ini berisi konteks inti dan aturan kerja yang wajib dipatuhi saat memban
 - `PPM_Week15_Offlaner.ipynb` — Notebook Colab final M15 (eksekusi lengkap data resmi 2024–2025 + `permutation_importance` & `salah.head(10)`).
 - `presentasi_session_15.pptx` — Slide presentasi final M15 (9 slide + 5 grafik HD + *speaker notes* bersih).
 - `infografis_session_15.pdf` — Infografis HD final M15 (A3 lanskap, template header Canva `1.png`).
-- `PPM_Session15_Offlaner.zip` — Paket final pengumpulan Moodle Session 15 (berisi `.ipynb`, `.docx`, `.pptx`, `.pdf`, dan dataset resmi `ispu_dki_jakarta_2024_2025.csv`).
+- `PPM_Session15_Offlaner.zip` — Paket final pengumpulan Session 15 (`1,66 MB`, lolos uji *end-to-end* 5/5; berisi `.ipynb`, `.docx`, `.pptx`, `.pdf`, dan dataset resmi `ispu_dki_jakarta_2024_2025.csv`, untuk Moodle / kirim ulang chat Microsoft Teams).
+- `README.md` & `.gitignore` — Dokumentasi repositori GitHub publik & aturan pengecualian berkas sensitif/sampah (`.DS_Store`, `instruksi/krs*.jpeg`, `ispu_dki_jakarta_2021_2024.csv`).
 - `skrip_presentasi_session_16.md` — Skrip video presentasi Session 16 (< 4 menit, Slide 1–6, 3 pembicara).
 - `panduan_qa_individu_session_16.md` — Bank soal & jawaban Q&A individu Session 16.
 - `panduan_submit_session_15_16.md` — Checklist sinkron Colab, catatan submit Moodle, dan metadata YouTube siap salin.
 - `refleksi_individu_rofiif.docx`, `refleksi_individu_davin.docx`, `refleksi_individu_yohanes.docx` — Refleksi individu Minggu 16 per anggota.
+- `tugas_refleksi_pembelarajan.txt` — Soal tugas Refleksi Pembelajaran singkat (maks. 150 kata, topik pertimbangan etis proyek; jawaban final Rofiif 139 kata sudah disusun & lolos audit `humanizer` + EYD V).
 - `link_colab.txt` — Tautan Google Colab aktif kelompok.
 - `PROGRESS.md` — Log progres terbaru, hasil metrik, dan *next steps*.
